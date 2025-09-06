@@ -1,0 +1,105 @@
+body > * {
+    font-family: 'Calibri';
+}
+
+table, th, td {
+    border: 1px solid;
+}
+
+table {
+    border-collapse: collapse;
+    margin: auto;
+    margin-top: 8vh;
+}
+
+th {
+    padding: 10px;
+    font-size: 18px;
+}
+
+td {
+    padding: 10px;
+    font-size: 16px;
+}
+
+#book-form-area {
+    margin-top: 4vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#new-book-btn {
+    padding: 12px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-radius: 25px;
+    font-size: 18px;
+    background-color: #3498DB;
+    color: #FFFFFF;
+    font-weight: bold;
+    border-width: 0px;
+    font-family: 'Calibri';
+}
+
+dialog {
+    border-width: 0px;
+    margin-top: 4vh;
+    border-radius: 20px;
+    margin: auto;
+}
+
+#book-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#book-form > * {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+}
+
+dialog > button {
+    padding-right: 7px;
+    padding-left: 7px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    background-color: red;
+    color: white;
+    font-size: 23px;
+    border-width: 0px;
+}
+
+#submitButton {
+    max-width: 7vw;
+    margin-top: 20px;
+    background-color: #059661;
+    border-width: 0px;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: 'Calibri';
+}
+
+.remove-button-cell {
+    text-align: center;
+}
+
+.remove-button {
+    background-color: red;
+    color: white;
+    font-weight: 900;
+    border: 0px;
+    border-radius: 50%;
+    padding-bottom: 7px;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-top: 5px;
+}
+

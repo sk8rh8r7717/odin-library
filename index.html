@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Book Name</th>
+                <th>Author</th>
+                <th>Pages</th>
+                <th>Read</th>
+                <th>Book ID</th>
+                <th>Remove Book</th>
+            </tr>
+        </thead>
+        <tbody class="libData">
+
+        </tbody>
+    </table>
+
+    <div id="book-form-area">
+        <button id="new-book-btn">New Book</button>
+    </div>
+    <dialog>
+        <button>×</button>
+        <form id="book-form">
+            <div>
+                <label for="bookName">Book Name</label>
+                <input type="text" id="bookName" name="bookName">
+            </div>
+            <div>
+                <label for="author">Author</label>
+                <input type="text" id="author" name="author">
+            </div>
+            <div>
+                <label for="pages">Pages</label>
+                <input type="number" id="pages" name="pages">
+            </div>
+            <div>
+                <label for="read">Read?</label>
+                <input type="checkbox" id="read" name="read">
+            </div>
+            <input type="submit" id="submitButton">
+        </form>
+    </dialog>
+</body>
+</html>
